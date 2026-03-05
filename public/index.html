@@ -3,644 +3,610 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Shanmukha Sai Praneeth — DevOps & SRE Engineer</title>
-<meta name="description" content="DevOps & SRE Engineer at Kensium Solutions — 5 years expertise in CI/CD, AWS, Kubernetes, Linux Infrastructure and Ecommerce platforms."/>
-<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<title>Shanmukha Sai Praneeth &mdash; DevOps &amp; SRE</title>
+<meta name="description" content="DevOps SRE Engineer 5 years Kensium Solutions."/>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{--g:#00ff41;--g2:#00cc33;--r:#ff4136;--b:#00aaff;--y:#ffe000;--bg:#030603;--s1:#070d07;--s2:#0a110a;--muted:#3a5c3a;--border:rgba(0,255,65,.1);--text:#c8e6c8;--bright:#e8ffe8;--font:'Share Tech Mono',monospace;--head:'Orbitron',monospace;}
 html{scroll-behavior:smooth;width:100%;}
-body{
-  background:#07070d;
-  color:#e8e8f0;
-  font-family:'Syne',sans-serif;
-  overflow-x:hidden;
-  width:100%;
-  min-width:0;
-  cursor:none;
-}
-:root{
-  --bg:#07070d;
-  --surface:#0f0f1a;
-  --surface2:#171726;
-  --accent:#00ffe0;
-  --accent2:#ff4d6d;
-  --accent3:#a78bfa;
-  --text:#e8e8f0;
-  --muted:#5a5a7a;
-  --border:rgba(255,255,255,0.06);
-  --glow:0 0 40px rgba(0,255,224,0.12);
-  --w:1400px;
-}
-
-/* CURSOR */
-.cursor{width:8px;height:8px;background:var(--accent);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9999;mix-blend-mode:difference;transition:transform .1s;}
-.cursor-ring{width:32px;height:32px;border:1px solid rgba(0,255,224,0.5);border-radius:50%;position:fixed;top:0;left:0;pointer-events:none;z-index:9998;}
-
-/* NOISE */
-body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:8000;opacity:.25;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");}
-
-/* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:500;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 5vw;background:rgba(7,7,13,0.9);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);}
-.nav-logo{font-family:'Space Mono',monospace;font-size:.85rem;color:var(--accent);letter-spacing:.06em;white-space:nowrap;}
-.nav-logo span{color:var(--accent2);}
-.nav-links{display:flex;gap:2rem;list-style:none;}
-.nav-links a{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s;font-weight:700;}
-.nav-links a:hover{color:var(--accent);}
-
-/* WRAPPER */
-.w{width:100%;max-width:var(--w);margin:0 auto;padding:0 5vw;}
-
-/* ─── HERO ─── */
-#hero{
-  width:100%;min-height:100vh;
-  display:flex;flex-direction:column;justify-content:center;
-  padding:7rem 5vw 5rem;
-  position:relative;overflow:hidden;
-}
-.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,255,224,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,255,224,.025) 1px,transparent 1px);background-size:64px 64px;animation:gridDrift 25s linear infinite;}
-@keyframes gridDrift{0%{transform:translateY(0)}100%{transform:translateY(64px)}}
-.hero-orb{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none;}
-.o1{width:600px;height:600px;background:rgba(0,255,224,.06);top:-150px;right:-150px;}
-.o2{width:450px;height:450px;background:rgba(255,77,109,.05);bottom:0;left:10%;}
-.o3{width:350px;height:350px;background:rgba(167,139,250,.05);top:30%;left:-80px;}
-
-.hero-eyebrow{font-family:'Space Mono',monospace;font-size:.72rem;color:var(--accent);letter-spacing:.22em;text-transform:uppercase;margin-bottom:1.4rem;display:flex;align-items:center;gap:.8rem;position:relative;animation:fadeUp .8s .1s both;}
-.hero-eyebrow::before{content:'';width:36px;height:1px;background:var(--accent);}
-
-.hero-name{font-size:clamp(3rem,7.5vw,6.5rem);font-weight:800;line-height:.95;letter-spacing:-.03em;margin-bottom:.8rem;position:relative;animation:fadeUp .8s .25s both;}
-.hero-name .n1{display:block;color:var(--text);}
-.hero-name .n2{display:block;background:linear-gradient(120deg,var(--accent) 0%,var(--accent3) 55%,var(--accent2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-
-.hero-title{font-family:'Space Mono',monospace;font-size:.88rem;color:var(--muted);margin-bottom:.5rem;letter-spacing:.04em;position:relative;animation:fadeUp .8s .4s both;}
-.hero-loc{font-family:'Space Mono',monospace;font-size:.78rem;color:var(--muted);margin-bottom:2.2rem;letter-spacing:.04em;position:relative;animation:fadeUp .8s .45s both;}
-.hero-loc span{color:var(--accent3);}
-
-.typed-wrap{font-family:'Space Mono',monospace;font-size:.88rem;color:var(--muted);margin-bottom:2.5rem;letter-spacing:.04em;position:relative;animation:fadeUp .8s .5s both;min-height:1.4em;}
-.typed-cursor{color:var(--accent);animation:blink 1s infinite;}
+body{background:var(--bg);color:var(--text);font-family:var(--font);overflow-x:hidden;width:100%;cursor:none;}
+#cur{width:4px;height:18px;background:var(--g);position:fixed;top:0;left:0;pointer-events:none;z-index:9999;mix-blend-mode:screen;box-shadow:0 0 8px var(--g);}
+#curDot{width:20px;height:20px;border:1px solid rgba(0,255,65,.35);position:fixed;top:0;left:0;pointer-events:none;z-index:9998;}
+body::before{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.07) 2px,rgba(0,0,0,.07) 4px);pointer-events:none;z-index:8500;}
+#matrix{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;opacity:.04;pointer-events:none;}
+nav{position:fixed;top:0;left:0;right:0;z-index:600;display:flex;align-items:center;justify-content:space-between;padding:.9rem 4vw;background:rgba(3,6,3,.93);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);}
+.n-logo{font-family:var(--head);font-size:.68rem;color:var(--g);letter-spacing:.12em;text-shadow:0 0 10px var(--g);}
+.n-logo span{color:var(--muted);}
+.n-links{display:flex;gap:1.8rem;list-style:none;}
+.n-links a{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s,text-shadow .2s;}
+.n-links a:hover{color:var(--g);text-shadow:0 0 8px var(--g);}
+.n-status{display:flex;align-items:center;gap:.4rem;font-size:.58rem;color:var(--g);}
+.n-dot{width:6px;height:6px;background:var(--g);border-radius:50%;animation:pulse 2s infinite;box-shadow:0 0 6px var(--g);}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.75)}}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
 
-.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;position:relative;animation:fadeUp .8s .65s both;}
-.btn-p{padding:.8rem 1.8rem;background:var(--accent);color:#000;font-weight:800;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;border:none;cursor:none;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));transition:transform .2s,box-shadow .2s;}
-.btn-p:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,255,224,.3);}
-.btn-o{padding:.8rem 1.8rem;background:transparent;color:var(--text);font-weight:700;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--border);cursor:none;text-decoration:none;display:inline-flex;align-items:center;transition:border-color .2s,color .2s;}
-.btn-o:hover{border-color:var(--accent3);color:var(--accent3);}
+/* HERO */
+#hero{position:relative;z-index:1;min-height:100vh;display:grid;grid-template-columns:1fr 300px;align-items:center;gap:4rem;padding:7rem 4vw 4rem;max-width:1300px;margin:0 auto;}
+.h-boot{font-size:.62rem;color:var(--muted);letter-spacing:.15em;margin-bottom:1.4rem;display:flex;align-items:center;gap:.7rem;}
+.h-boot::before{content:'>';color:var(--g);}
+.h-boot .bc{color:var(--g);animation:blink 1s infinite;}
+.h-name{font-family:var(--head);font-size:clamp(2rem,5vw,4.5rem);font-weight:900;line-height:.95;letter-spacing:-.02em;margin-bottom:.8rem;}
+.l1{display:block;color:var(--bright);text-shadow:0 0 25px rgba(0,255,65,.25);}
+.l2{display:block;color:var(--g);text-shadow:0 0 20px var(--g),0 0 50px rgba(0,255,65,.2);}
+.h-role{font-size:.78rem;color:var(--muted);margin-bottom:.35rem;letter-spacing:.05em;}
+.h-loc{font-size:.7rem;color:var(--muted);margin-bottom:.3rem;}
+.h-loc span{color:var(--g);}
+.h-email{font-size:.68rem;color:var(--muted);margin-bottom:2rem;}
+.h-email a{color:var(--g);text-decoration:none;}
+.h-email a:hover{text-shadow:0 0 8px var(--g);}
+.typed-line{font-size:.78rem;color:var(--g);margin-bottom:2.5rem;min-height:1.4em;text-shadow:0 0 8px var(--g);}
+.h-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:3rem;}
+.btn-hack{padding:.65rem 1.4rem;background:transparent;color:var(--g);font-family:var(--font);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(0,255,65,.4);cursor:none;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;transition:all .2s;}
+.btn-hack:hover{background:rgba(0,255,65,.07);box-shadow:0 0 16px rgba(0,255,65,.2);text-shadow:0 0 8px var(--g);}
+.btn-hack.solid{background:var(--g);color:#000;font-weight:700;border-color:var(--g);}
+.btn-hack.solid:hover{box-shadow:0 0 24px rgba(0,255,65,.5);}
+.h-stats{display:flex;gap:2rem;flex-wrap:wrap;}
+.h-stat .n{font-family:var(--head);font-size:1.7rem;font-weight:900;color:var(--g);text-shadow:0 0 14px var(--g);line-height:1;}
+.h-stat .l{font-size:.58rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:.2rem;}
+.h-right{display:flex;align-items:center;justify-content:center;}
+.av-wrap{position:relative;width:260px;height:260px;}
+.av-ring{position:absolute;inset:-10px;border:1px solid rgba(0,255,65,.18);border-radius:50%;animation:spin 20s linear infinite;}
+.av-ring2{position:absolute;inset:-22px;border:1px dashed rgba(0,255,65,.07);border-radius:50%;animation:spin 35s linear infinite reverse;}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.av-img{width:260px;height:260px;border-radius:50%;object-fit:cover;border:2px solid rgba(0,255,65,.25);box-shadow:0 0 35px rgba(0,255,65,.18),0 0 70px rgba(0,255,65,.06);}
+.av-c{position:absolute;width:12px;height:12px;border-color:var(--g);border-style:solid;}
+.ac-tl{top:-3px;left:-3px;border-width:2px 0 0 2px;}
+.ac-tr{top:-3px;right:-3px;border-width:2px 2px 0 0;}
+.ac-bl{bottom:-3px;left:-3px;border-width:0 0 2px 2px;}
+.ac-br{bottom:-3px;right:-3px;border-width:0 2px 2px 0;}
 
-.hero-stats{display:flex;gap:3rem;flex-wrap:wrap;position:relative;animation:fadeUp .8s .8s both;margin-top:3.5rem;}
-.stat-item .num{font-size:2.2rem;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;}
-.stat-item .lbl{font-family:'Space Mono',monospace;font-size:.65rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:.2rem;}
+/* SECTION */
+.sec-outer{position:relative;z-index:1;padding:6rem 4vw;}
+.sec-outer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--g),transparent);opacity:.2;}
+.sec-outer.alt{background:var(--s1);}
+.sec-inner{max-width:1300px;margin:0 auto;}
+.sec-pre{font-size:.58rem;color:var(--muted);letter-spacing:.2em;text-transform:uppercase;margin-bottom:.5rem;display:flex;align-items:center;gap:.5rem;}
+.sec-pre::before{content:'[';color:var(--g);}
+.sec-pre::after{content:']';color:var(--g);}
+.sec-h{font-family:var(--head);font-size:clamp(1.8rem,4vw,3rem);font-weight:900;color:var(--bright);letter-spacing:-.02em;margin-bottom:3rem;text-shadow:0 0 20px rgba(0,255,65,.15);}
+.sec-h span{color:var(--g);}
 
-@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-
-/* ─── SECTION BASE ─── */
-section{width:100%;padding:7rem 5vw;position:relative;}
-.sec-tag{font-family:'Space Mono',monospace;font-size:.68rem;color:var(--accent2);letter-spacing:.24em;text-transform:uppercase;margin-bottom:.8rem;display:flex;align-items:center;gap:.6rem;}
-.sec-tag::before{content:'//';color:var(--muted);}
-.sec-h{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:800;letter-spacing:-.03em;line-height:1;margin-bottom:3.5rem;}
-
-/* ─── ABOUT ─── */
-#about{background:var(--surface);}
-#about::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
-.about-text p{font-size:1rem;line-height:1.85;color:rgba(232,232,240,.72);margin-bottom:1.2rem;}
-.about-text p strong{color:var(--accent);font-weight:700;}
-.about-meta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0;}
-.meta-pill{font-family:'Space Mono',monospace;font-size:.65rem;padding:.35rem .9rem;border:1px solid var(--border);color:var(--muted);letter-spacing:.08em;}
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:5rem;align-items:start;}
+.a-line{display:flex;gap:0;border-bottom:1px solid var(--border);padding:.85rem 0;}
+.a-line:last-child{border-bottom:none;}
+.a-idx{font-size:.58rem;color:var(--muted);width:32px;flex-shrink:0;padding-top:.1rem;}
+.a-txt{font-size:.8rem;line-height:1.75;color:var(--text);}
+.a-txt strong{color:var(--g);}
+.a-txt em{color:var(--y);font-style:normal;}
 
 /* TERMINAL */
-.term{background:var(--bg);border:1px solid var(--border);border-radius:6px;overflow:hidden;box-shadow:var(--glow);}
-.term-bar{padding:.7rem 1rem;background:var(--surface2);display:flex;align-items:center;gap:.45rem;border-bottom:1px solid var(--border);}
-.dot{width:10px;height:10px;border-radius:50%;}
-.dr{background:#ff5f57;}.dy{background:#febc2e;}.dg{background:#28c840;}
-.term-fn{font-family:'Space Mono',monospace;font-size:.65rem;color:var(--muted);margin-left:auto;}
-.term-body{padding:1.3rem 1.5rem;font-family:'Space Mono',monospace;font-size:.78rem;line-height:1.9;}
-.tp{color:var(--accent3);}.tc{color:var(--text);}.to{padding-left:1.4rem;color:var(--muted);}
-.tg{color:#28c840;}.tcy{color:var(--accent);}.tpk{color:var(--accent2);}
+.term{border:1px solid var(--border);background:var(--bg);box-shadow:0 0 25px rgba(0,255,65,.04);}
+.term-bar{padding:.55rem .9rem;background:var(--s2);display:flex;align-items:center;gap:.4rem;border-bottom:1px solid var(--border);}
+.tb-d{display:flex;gap:.35rem;}
+.tbd{width:9px;height:9px;border-radius:50%;}
+.tbd.r{background:#ff5f57;}.tbd.y{background:#febc2e;}.tbd.g2{background:#28c840;}
+.tb-t{font-size:.6rem;color:var(--muted);margin-left:auto;}
+.term-body{padding:1.1rem 1.3rem;font-size:.73rem;line-height:1.9;}
+.tl{display:flex;gap:.5rem;}
+.tp{color:var(--g);}
+.tc{color:var(--bright);}
+.to{padding-left:1.1rem;color:var(--muted);}
+.to.g{color:#28c840;}.to.cy{color:var(--g);}.to.y{color:var(--y);}.to.b{color:var(--b);}
 
-/* ─── EXPERIENCE ─── */
-#experience{background:var(--bg);}
-#experience::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent2),transparent);}
-.exp-list{display:flex;flex-direction:column;gap:0;}
-.exp-item{display:grid;grid-template-columns:220px 1fr;gap:3rem;padding:2.5rem 0;border-bottom:1px solid var(--border);position:relative;}
-.exp-item:last-child{border-bottom:none;}
-.exp-meta .company{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:.3rem;}
-.exp-meta .period{font-family:'Space Mono',monospace;font-size:.68rem;color:var(--accent);letter-spacing:.06em;margin-bottom:.3rem;}
-.exp-meta .loc{font-family:'Space Mono',monospace;font-size:.65rem;color:var(--muted);}
-.exp-content .role{font-size:1.2rem;font-weight:700;color:var(--text);margin-bottom:1rem;letter-spacing:-.02em;}
-.exp-content ul{list-style:none;display:flex;flex-direction:column;gap:.6rem;}
-.exp-content li{font-size:.88rem;line-height:1.7;color:rgba(232,232,240,.7);padding-left:1.2rem;position:relative;}
-.exp-content li::before{content:'▹';position:absolute;left:0;color:var(--accent);font-size:.8rem;}
-.exp-content li strong{color:var(--accent3);}
+/* EXP */
+.exp-grid{display:grid;grid-template-columns:190px 1fr;gap:0;}
+.exp-nav{border-right:1px solid var(--border);padding-right:0;display:flex;flex-direction:column;}
+.exp-tab{padding:.85rem .8rem;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);cursor:none;border-right:2px solid transparent;margin-right:-1px;transition:all .2s;background:none;font-family:var(--font);}
+.exp-tab.active,.exp-tab:hover{color:var(--g);border-right-color:var(--g);background:rgba(0,255,65,.03);text-shadow:0 0 6px var(--g);}
+.exp-detail{padding-left:3rem;}
+.exp-panel{display:none;}
+.exp-panel.active{display:block;}
+.exp-co{font-family:var(--head);font-size:1.05rem;font-weight:700;color:var(--g);text-shadow:0 0 10px var(--g);margin-bottom:.35rem;}
+.exp-role{font-size:.88rem;color:var(--bright);margin-bottom:.2rem;letter-spacing:.03em;}
+.exp-meta{display:flex;gap:1rem;margin-bottom:1.8rem;flex-wrap:wrap;}
+.eb{font-size:.58rem;padding:.22rem .65rem;border:1px solid;letter-spacing:.09em;text-transform:uppercase;}
+.eb.g{border-color:rgba(0,255,65,.3);color:var(--g);}
+.eb.y{border-color:rgba(255,224,0,.3);color:var(--y);}
+.eb.b{border-color:rgba(0,170,255,.3);color:var(--b);}
+.kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-bottom:1.8rem;}
+.kpi{background:var(--s2);border:1px solid var(--border);padding:.9rem;position:relative;overflow:hidden;}
+.kpi::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--g);opacity:.25;}
+.kpi-n{font-family:var(--head);font-size:1.3rem;font-weight:900;color:var(--g);text-shadow:0 0 10px var(--g);line-height:1;margin-bottom:.25rem;}
+.kpi-n.r{color:var(--r);text-shadow:0 0 10px var(--r);}
+.kpi-n.b{color:var(--b);text-shadow:0 0 10px var(--b);}
+.kpi-n.y{color:var(--y);text-shadow:0 0 10px var(--y);}
+.kpi-l{font-size:.62rem;color:var(--muted);line-height:1.35;}
+.resp-grid{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin-bottom:1.5rem;}
+.ri{background:var(--s2);border:1px solid var(--border);border-left:2px solid var(--g);padding:.7rem .85rem;font-size:.72rem;line-height:1.55;color:var(--text);}
+.ri strong{color:var(--g);}
+.tech-section .tl-label{font-size:.58rem;color:var(--muted);letter-spacing:.15em;text-transform:uppercase;margin-bottom:.5rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;}
+.chip{font-size:.58rem;padding:.2rem .5rem;border:1px solid var(--border);color:var(--muted);letter-spacing:.06em;transition:all .2s;}
+.chip:hover{border-color:rgba(0,255,65,.3);color:var(--g);}
+.chip.a{border-color:rgba(0,255,65,.2);color:var(--g);}
+.chip.r{border-color:rgba(255,65,54,.2);color:var(--r);}
+.chip.b{border-color:rgba(0,170,255,.2);color:var(--b);}
 
-/* ─── PROJECTS ─── */
-#projects{background:var(--surface);}
-#projects::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent3),transparent);}
-.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--border);border:1px solid var(--border);}
-.proj-card{background:var(--bg);padding:2.2rem;position:relative;overflow:hidden;transition:background .3s;cursor:none;}
-.proj-card:hover{background:var(--surface2);}
-.proj-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,255,224,.03),transparent);opacity:0;transition:opacity .3s;}
-.proj-card:hover::after{opacity:1;}
-.proj-card.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;}
-.p-num{font-family:'Space Mono',monospace;font-size:.62rem;color:var(--muted);letter-spacing:.15em;margin-bottom:1.2rem;}
-.p-icon{font-size:1.8rem;margin-bottom:.8rem;}
-.p-title{font-size:1.15rem;font-weight:700;margin-bottom:.65rem;letter-spacing:-.02em;}
-.p-desc{font-size:.83rem;color:var(--muted);line-height:1.7;margin-bottom:1.3rem;}
-.p-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.3rem;}
-.tag{font-family:'Space Mono',monospace;font-size:.6rem;padding:.22rem .55rem;border:1px solid var(--border);color:var(--muted);letter-spacing:.07em;}
-.tag.a{border-color:rgba(0,255,224,.25);color:var(--accent);}
-.tag.b{border-color:rgba(255,77,109,.25);color:var(--accent2);}
-.tag.c{border-color:rgba(167,139,250,.25);color:var(--accent3);}
-.p-link{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;transition:gap .2s;}
-.p-link:hover{gap:.8rem;}
-/* pipeline vis */
-.pipe-vis{height:180px;border:1px solid var(--border);background:var(--bg);display:flex;align-items:center;justify-content:center;}
-.pipeline{display:flex;align-items:center;width:100%;padding:0 1.2rem;gap:0;}
-.ps{flex:1;text-align:center;font-family:'Space Mono',monospace;font-size:.55rem;color:var(--muted);}
-.pb{padding:.35rem .2rem;border:1px solid var(--border);margin-bottom:.35rem;font-size:.5rem;transition:border-color .3s,color .3s;}
-.pb.act{border-color:var(--accent);color:var(--accent);}
-.pb.done{border-color:#28c840;color:#28c840;}
-.pa{font-size:.75rem;color:var(--border);flex-shrink:0;}
+/* PROJECTS */
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);}
+.pc{background:var(--bg);padding:1.7rem;position:relative;overflow:hidden;transition:background .25s;}
+.pc:hover{background:var(--s2);}
+.pc::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--g),transparent);transform:scaleX(0);transform-origin:center;transition:transform .3s;}
+.pc:hover::after{transform:scaleX(1);}
+.pc.wide{grid-column:span 2;}
+.p-n{font-size:.56rem;color:var(--muted);letter-spacing:.18em;margin-bottom:.9rem;}
+.p-ico{font-size:1.3rem;margin-bottom:.6rem;}
+.p-title{font-family:var(--head);font-size:.85rem;font-weight:700;color:var(--bright);margin-bottom:.55rem;letter-spacing:.02em;}
+.p-desc{font-size:.72rem;color:var(--muted);line-height:1.62;margin-bottom:1.1rem;}
+.p-tags{display:flex;flex-wrap:wrap;gap:.3rem;}
 
-/* ─── SKILLS ─── */
-#skills{background:var(--bg);}
-#skills::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);}
-.skills-wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:6rem;align-items:start;}
-.skills-left p{font-size:.95rem;line-height:1.85;color:rgba(232,232,240,.65);margin-bottom:1.2rem;}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;}
-.chip{padding:.35rem .85rem;background:var(--surface);border:1px solid var(--border);font-size:.75rem;font-weight:600;color:var(--text);transition:border-color .2s,color .2s,background .2s;cursor:default;}
-.chip:hover{border-color:var(--accent);color:var(--accent);background:rgba(0,255,224,.04);}
-.skills-right{display:flex;flex-direction:column;gap:2.5rem;}
-.sk-cat-title{font-family:'Space Mono',monospace;font-size:.65rem;color:var(--accent2);letter-spacing:.2em;text-transform:uppercase;margin-bottom:1rem;padding-bottom:.4rem;border-bottom:1px solid var(--border);}
-.sk-bars{display:flex;flex-direction:column;gap:.85rem;}
-.sk-row{display:flex;align-items:center;gap:1.2rem;}
-.sk-lbl{font-size:.82rem;font-weight:600;width:130px;flex-shrink:0;}
-.sk-track{flex:1;height:2px;background:var(--border);position:relative;overflow:hidden;}
-.sk-fill{position:absolute;left:0;top:0;bottom:0;transform:scaleX(0);transform-origin:left;transition:transform 1.3s cubic-bezier(.23,1,.32,1);}
-.sk-fill.c1{background:linear-gradient(90deg,var(--accent),var(--accent3));}
-.sk-fill.c2{background:linear-gradient(90deg,var(--accent2),var(--accent3));}
-.sk-fill.c3{background:linear-gradient(90deg,var(--accent3),var(--accent));}
+/* SKILLS */
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);}
+.sk-blk{background:var(--s1);padding:1.7rem;}
+.sk-t{font-family:var(--head);font-size:.6rem;font-weight:700;color:var(--g);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.1rem;padding-bottom:.4rem;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.4rem;}
+.sk-t::before{content:'>';font-size:.55rem;}
+.sk-list{display:flex;flex-direction:column;gap:.5rem;}
+.sk-row{display:flex;align-items:center;gap:.8rem;}
+.sk-name{font-size:.7rem;color:var(--text);width:115px;flex-shrink:0;}
+.sk-bar{flex:1;height:2px;background:rgba(0,255,65,.06);}
+.sk-fill{height:100%;transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.23,1,.32,1);}
+.sk-fill.g{background:var(--g);box-shadow:0 0 4px var(--g);}
+.sk-fill.r{background:var(--r);box-shadow:0 0 4px var(--r);}
+.sk-fill.b{background:var(--b);box-shadow:0 0 4px var(--b);}
+.sk-fill.y{background:var(--y);box-shadow:0 0 4px var(--y);}
 .sk-fill.animated{transform:scaleX(1);}
-.sk-pct{font-family:'Space Mono',monospace;font-size:.65rem;color:var(--muted);width:32px;text-align:right;}
+.sk-pct{font-size:.58rem;color:var(--muted);width:28px;text-align:right;}
 
-/* ─── ACHIEVEMENTS ─── */
-#achievements{background:var(--surface);}
-#achievements::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent2),transparent);}
-.ach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5px;background:var(--border);border:1px solid var(--border);}
-.ach-card{background:var(--bg);padding:2rem 1.8rem;text-align:center;}
-.ach-num{font-size:2.8rem;font-weight:800;line-height:1;margin-bottom:.5rem;}
-.ach-num.c1{background:linear-gradient(135deg,var(--accent),var(--accent3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.ach-num.c2{background:linear-gradient(135deg,var(--accent2),var(--accent3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.ach-num.c3{background:linear-gradient(135deg,var(--accent3),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.ach-num.c4{background:linear-gradient(135deg,var(--accent2),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.ach-label{font-size:.82rem;color:var(--muted);line-height:1.5;}
+/* ACHIEVEMENTS */
+.kpi-big{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);margin-bottom:2.5rem;}
+.kb{background:var(--bg);padding:1.8rem 1.4rem;text-align:center;border-top:2px solid transparent;transition:border-color .2s;}
+.kb:hover{border-top-color:var(--g);}
+.kb-n{font-family:var(--head);font-size:2rem;font-weight:900;line-height:1;margin-bottom:.35rem;}
+.kb-n.g{color:var(--g);text-shadow:0 0 18px var(--g);}
+.kb-n.r{color:var(--r);text-shadow:0 0 18px var(--r);}
+.kb-n.b{color:var(--b);text-shadow:0 0 18px var(--b);}
+.kb-n.y{color:var(--y);text-shadow:0 0 18px var(--y);}
+.kb-l{font-size:.65rem;color:var(--muted);line-height:1.45;}
+.gandalf{background:var(--bg);border:1px solid rgba(0,170,255,.2);padding:2rem;display:grid;grid-template-columns:110px 1fr;gap:2rem;align-items:center;}
+.gimg{width:110px;height:110px;border-radius:8px;object-fit:cover;border:1px solid rgba(0,170,255,.25);box-shadow:0 0 18px rgba(0,170,255,.12);}
+.g-title{font-family:var(--head);font-size:.95rem;font-weight:700;color:var(--b);text-shadow:0 0 10px var(--b);margin-bottom:.4rem;}
+.g-sub{font-size:.7rem;color:var(--muted);margin-bottom:.8rem;line-height:1.6;}
 
-/* ─── CONTACT ─── */
-#contact{background:var(--bg);min-height:55vh;display:flex;flex-direction:column;justify-content:center;}
-#contact::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent3),transparent);}
-.contact-inner{max-width:720px;}
-.contact-h{font-size:clamp(2.2rem,5.5vw,4.5rem);font-weight:800;letter-spacing:-.04em;line-height:1;margin-bottom:1.2rem;}
-.contact-h .hl{background:linear-gradient(135deg,var(--accent2),var(--accent3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.contact-sub{font-size:.95rem;color:var(--muted);margin-bottom:2.5rem;line-height:1.75;}
-.contact-links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:2.5rem;}
-.c-link{display:flex;align-items:center;gap:.55rem;padding:.8rem 1.4rem;border:1px solid var(--border);color:var(--text);text-decoration:none;font-weight:600;font-size:.82rem;transition:border-color .2s,color .2s,transform .2s;cursor:none;}
-.c-link:hover{transform:translateY(-3px);}
-.c-link.em:hover{border-color:var(--accent);color:var(--accent);}
-.c-link.li:hover{border-color:#0a66c2;color:#0a66c2;}
-.c-link.gh:hover{border-color:var(--accent3);color:var(--accent3);}
-.c-link.ph:hover{border-color:var(--accent2);color:var(--accent2);}
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.c-h{font-family:var(--head);font-size:clamp(1.7rem,3.8vw,3rem);font-weight:900;line-height:1.05;margin-bottom:1rem;}
+.c-h .hl{color:var(--g);text-shadow:0 0 18px var(--g);}
+.c-sub{font-size:.78rem;color:var(--muted);line-height:1.75;margin-bottom:2rem;}
+.c-links{display:flex;flex-direction:column;gap:.6rem;}
+.c-link{display:flex;align-items:center;gap:.75rem;padding:.7rem .95rem;border:1px solid var(--border);color:var(--text);text-decoration:none;font-size:.72rem;letter-spacing:.05em;transition:all .2s;position:relative;overflow:hidden;}
+.c-link::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--g);transform:scaleY(0);transition:transform .2s;}
+.c-link:hover{border-color:rgba(0,255,65,.18);color:var(--g);background:rgba(0,255,65,.025);text-shadow:0 0 6px var(--g);}
+.c-link:hover::before{transform:scaleY(1);}
+.c-ico{font-size:.85rem;width:18px;text-align:center;flex-shrink:0;}
 
-/* FORM */
-.cf{display:flex;flex-direction:column;gap:.9rem;max-width:520px;}
-.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;}
-.cf-field{display:flex;flex-direction:column;gap:.35rem;}
-.cf-field label{font-family:'Space Mono',monospace;font-size:.6rem;color:var(--muted);letter-spacing:.15em;text-transform:uppercase;}
-.cf-field input,.cf-field textarea{background:var(--surface);border:1px solid var(--border);color:var(--text);padding:.7rem 1rem;font-family:'Syne',sans-serif;font-size:.88rem;outline:none;transition:border-color .2s;resize:none;cursor:none;width:100%;}
-.cf-field input:focus,.cf-field textarea:focus{border-color:var(--accent);}
-.cf-status{font-family:'Space Mono',monospace;font-size:.72rem;padding:.4rem 0;}
-.cf-status.ok{color:#28c840;}.cf-status.err{color:var(--accent2);}
+footer{position:relative;z-index:1;padding:1.3rem 4vw;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;}
+footer p{font-size:.6rem;color:var(--muted);}
+footer span{color:var(--g);}
 
-/* FOOTER */
-footer{padding:1.6rem 5vw;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;}
-footer p{font-family:'Space Mono',monospace;font-size:.65rem;color:var(--muted);}
-.fd{color:var(--accent);}
+/* GLITCH */
+.glitch{position:relative;}
+.glitch::before,.glitch::after{content:attr(data-text);position:absolute;top:0;left:0;}
+.glitch::before{color:var(--r);clip-path:polygon(0 0,100% 0,100% 35%,0 35%);animation:gt 5s infinite 1s;opacity:.55;}
+.glitch::after{color:var(--b);clip-path:polygon(0 65%,100% 65%,100% 100%,0 100%);animation:gb 5s infinite 1.8s;opacity:.55;}
+@keyframes gt{0%,91%,100%{transform:translate(0)}92%{transform:translate(-2px,1px)}94%{transform:translate(2px,-1px)}96%{transform:translate(0)}}
+@keyframes gb{0%,91%,100%{transform:translate(0)}93%{transform:translate(2px,1px)}95%{transform:translate(-2px,-1px)}97%{transform:translate(0)}}
 
-/* FADE UP */
-.fu{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease;}
-.fu.vis{opacity:1;transform:translateY(0);}
+.fi{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease;}
+.fi.vis{opacity:1;transform:translateY(0);}
 
-/* RESPONSIVE */
-@media(max-width:1100px){
-  .about-grid{grid-template-columns:1fr;}
-  .skills-wrap{grid-template-columns:1fr;gap:3rem;}
+@media(max-width:1000px){
+  #hero{grid-template-columns:1fr;padding-top:7rem;}
+  .h-right{display:none;}
+  .about-grid,.contact-grid{grid-template-columns:1fr;}
+  .exp-grid{grid-template-columns:1fr;}
+  .exp-nav{flex-direction:row;border-right:none;border-bottom:1px solid var(--border);padding-bottom:0;margin-bottom:2rem;overflow-x:auto;}
+  .exp-tab{border-right:none;border-bottom:2px solid transparent;margin-right:0;margin-bottom:-1px;white-space:nowrap;}
+  .exp-tab.active,.exp-tab:hover{border-bottom-color:var(--g);border-right-color:transparent;}
+  .exp-detail{padding-left:0;}
+  .kpi-row{grid-template-columns:1fr 1fr 1fr;}
+  .resp-grid{grid-template-columns:1fr;}
   .proj-grid{grid-template-columns:1fr 1fr;}
-  .proj-card.wide{grid-column:span 2;grid-template-columns:1fr;}
-  .ach-grid{grid-template-columns:repeat(2,1fr);}
-  .exp-item{grid-template-columns:1fr;gap:1rem;}
+  .pc.wide{grid-column:span 1;}
+  .skills-grid{grid-template-columns:1fr 1fr;}
+  .kpi-big{grid-template-columns:1fr 1fr;}
+  .gandalf{grid-template-columns:80px 1fr;gap:1.2rem;}
+  .gimg{width:80px;height:80px;}
 }
-@media(max-width:700px){
-  nav{padding:.9rem 4vw;}
-  .nav-links{gap:1rem;}
-  .nav-links a{font-size:.65rem;}
-  section{padding:5rem 4vw;}
-  #hero{padding:6rem 4vw 4rem;}
-  .proj-grid{grid-template-columns:1fr;}
-  .proj-card.wide{grid-column:span 1;grid-template-columns:1fr;}
-  .ach-grid{grid-template-columns:1fr 1fr;}
-  .hero-stats{gap:1.5rem;}
-  .cf-row{grid-template-columns:1fr;}
+@media(max-width:600px){
+  nav{padding:.8rem 4vw;}
+  .n-links{gap:.8rem;}
+  .n-links a{font-size:.55rem;}
+  .sec-outer{padding:5rem 4vw;}
+  .proj-grid,.skills-grid{grid-template-columns:1fr;}
+  .kpi-big{grid-template-columns:1fr 1fr;}
+  .kpi-row{grid-template-columns:1fr 1fr;}
   footer{flex-direction:column;text-align:center;}
 }
 </style>
 </head>
 <body>
+<canvas id="matrix"></canvas>
+<div id="cur"></div>
+<div id="curDot"></div>
 
-<div class="cursor" id="cur"></div>
-<div class="cursor-ring" id="curR"></div>
-
-<!-- NAV -->
 <nav>
-  <div class="nav-logo">~/sai<span>praneeth</span></div>
-  <ul class="nav-links">
+  <div class="n-logo">sai<span>praneeth</span>.dev</div>
+  <ul class="n-links">
     <li><a href="#about">About</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
+  <div class="n-status"><div class="n-dot"></div>ONLINE</div>
 </nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-grid"></div>
-  <div class="hero-orb o1"></div>
-  <div class="hero-orb o2"></div>
-  <div class="hero-orb o3"></div>
-
-  <div class="hero-eyebrow">DevOps · SRE · Production Support</div>
-
-  <h1 class="hero-name">
-    <span class="n1">Shanmukha Sai</span>
-    <span class="n2">Praneeth</span>
-  </h1>
-
-  <div class="hero-title">DevOps Support Engineer — Kensium Solutions</div>
-  <div class="hero-loc">📍 Hyderabad, India &nbsp;|&nbsp; <span>saipraneeth3722@gmail.com</span> &nbsp;|&nbsp; +91-9618824355</div>
-
-  <div class="typed-wrap"><span id="typed"></span><span class="typed-cursor">_</span></div>
-
-  <div class="hero-cta">
-    <a href="#experience" class="btn-p">View Experience</a>
-    <a href="#contact" class="btn-o">Get in Touch</a>
+<div style="position:relative;z-index:1;">
+<div id="hero">
+  <div class="h-left">
+    <div class="h-boot">SYSTEM INITIALIZED &nbsp;<span class="bc">&#9608;</span></div>
+    <h1 class="h-name">
+      <span class="l1">Shanmukha Sai</span>
+      <span class="l2 glitch" data-text="Praneeth">Praneeth</span>
+    </h1>
+    <div class="h-role">&gt; DevOps &amp; SRE Engineer &mdash; Kensium Solutions</div>
+    <div class="h-loc">&gt; &#128205; <span>Hyderabad, India</span> &nbsp;|&nbsp; 5 Years Experience</div>
+    <div class="h-email">&gt; <a href="mailto:saipraneeth3722@gmail.com">saipraneeth3722@gmail.com</a> &nbsp;|&nbsp; <a href="tel:+919618824355" style="color:var(--g);text-decoration:none;">+91-9618824355</a></div>
+    <div class="typed-line"><span id="typed"></span><span style="animation:blink 1s infinite;display:inline-block;">&#9608;</span></div>
+    <div class="h-btns">
+      <a href="#experience" class="btn-hack solid">$ ls experience</a>
+      <a href="#contact" class="btn-hack">./contact.sh</a>
+    </div>
+    <div class="h-stats">
+      <div class="h-stat"><div class="n">5+</div><div class="l">yrs</div></div>
+      <div class="h-stat"><div class="n">99.9%</div><div class="l">uptime</div></div>
+      <div class="h-stat"><div class="n">60+</div><div class="l">scripts</div></div>
+      <div class="h-stat"><div class="n">30%</div><div class="l">faster</div></div>
+      <div class="h-stat"><div class="n">10+</div><div class="l">awards</div></div>
+    </div>
   </div>
-
-  <div class="hero-stats">
-    <div class="stat-item"><div class="num">5+</div><div class="lbl">Years Experience</div></div>
-    <div class="stat-item"><div class="num">99.9%</div><div class="lbl">Uptime Achieved</div></div>
-    <div class="stat-item"><div class="num">60+</div><div class="lbl">Automation Scripts</div></div>
-    <div class="stat-item"><div class="num">30%</div><div class="lbl">Faster Releases</div></div>
-    <div class="stat-item"><div class="num">10+</div><div class="lbl">Client Recognitions</div></div>
+  <div class="h-right">
+    <div class="av-wrap">
+      <div class="av-ring"></div><div class="av-ring2"></div>
+      <div class="av-c ac-tl"></div><div class="av-c ac-tr"></div>
+      <div class="av-c ac-bl"></div><div class="av-c ac-br"></div>
+      <img class="av-img" src="avatar.png" alt="Shanmukha Sai Praneeth"/>
+    </div>
   </div>
-</section>
+</div>
+</div>
 
 <!-- ABOUT -->
-<section id="about">
-  <div class="sec-tag">01 — About Me</div>
-  <h2 class="sec-h fu">Who I Am</h2>
-  <div class="about-grid">
-    <div class="about-text fu">
-      <p>I'm a <strong>results-driven DevOps & SRE Engineer</strong> with over <strong>5 years of expertise</strong> architecting and managing Linux infrastructure, CI/CD pipelines, and high-availability eCommerce platforms at <strong>Kensium Solutions</strong>.</p>
-      <p>I've maintained <strong>99.9% uptime</strong> across multi-environment Magento systems, accelerated release cycles by <strong>30%</strong> through automation, and achieved <strong>25% cost savings</strong> via infrastructure optimisation.</p>
-      <p>Adept at cross-functional collaboration with development, QA, and architecture teams — and an experienced mentor to junior engineers in debugging, deployments, and incident management.</p>
-      <div class="about-meta">
-        <span class="meta-pill">Linux Administration</span>
-        <span class="meta-pill">Incident Management</span>
-        <span class="meta-pill">CI/CD Pipelines</span>
-        <span class="meta-pill">AWS Cloud</span>
-        <span class="meta-pill">Magento</span>
-        <span class="meta-pill">Ecommerce Infra</span>
-      </div>
-      <a href="#contact" class="btn-o" style="display:inline-flex;margin-top:1rem;">Let's Connect →</a>
+<div id="about" class="sec-outer alt">
+<div class="sec-inner">
+  <div class="fi"><div class="sec-pre">01 &mdash; about</div><h2 class="sec-h">Who I <span>Am</span></h2></div>
+  <div class="about-grid fi">
+    <div>
+      <div class="a-line"><div class="a-idx">01</div><div class="a-txt">Results-driven <strong>DevOps &amp; SRE Engineer</strong> with <strong>5+ years</strong> architecting resilient Linux infrastructure and high-availability <em>Magento ecommerce</em> platforms.</div></div>
+      <div class="a-line"><div class="a-idx">02</div><div class="a-txt">Maintained <strong>99.9% uptime</strong> across multi-environment production systems at <strong>Kensium Solutions</strong> &mdash; a benchmark I treat as a minimum, not a target.</div></div>
+      <div class="a-line"><div class="a-idx">03</div><div class="a-txt">Accelerated release cycles by <strong>30%</strong> via CI/CD automation and cut operational costs by <strong>25%</strong> through intelligent infrastructure optimisation.</div></div>
+      <div class="a-line"><div class="a-idx">04</div><div class="a-txt">Developed <strong>60+ automation scripts</strong> in Bash, Python, Docker &amp; Power Automate &mdash; eliminating manual toil across 10+ client environments.</div></div>
+      <div class="a-line"><div class="a-idx">05</div><div class="a-txt">Mentor to junior engineers. Primary technical liaison to clients and hosting partners. Fluent in <em>English, Hindi, Telugu &amp; Marathi</em>.</div></div>
+      <div class="a-line"><div class="a-idx">06</div><div class="a-txt"><strong>B.Tech CSE</strong> &mdash; Vignan Institute of Technology &amp; Science, 2020.</div></div>
     </div>
-    <div class="term fu">
-      <div class="term-bar"><div class="dot dr"></div><div class="dot dy"></div><div class="dot dg"></div><div class="term-fn">about.sh</div></div>
+    <div class="term">
+      <div class="term-bar"><div class="tb-d"><div class="tbd r"></div><div class="tbd y"></div><div class="tbd g2"></div></div><div class="tb-t">whoami.sh</div></div>
       <div class="term-body">
-        <div style="display:flex;gap:.6rem"><span class="tp">$</span><span class="tc">whoami</span></div>
-        <div class="to tcy">P Shanmukha Sai Praneeth</div>
-        <div style="display:flex;gap:.6rem;margin-top:.4rem"><span class="tp">$</span><span class="tc">cat role.txt</span></div>
-        <div class="to tg">DevOps Support Engineer @ Kensium Solutions</div>
-        <div style="display:flex;gap:.6rem;margin-top:.4rem"><span class="tp">$</span><span class="tc">cat expertise.txt</span></div>
-        <div class="to tg">✓ Multi-env Infrastructure (Dev/UAT/Stage/Prod)</div>
-        <div class="to tg">✓ CI/CD — Jenkins, CodeBuild, Bitbucket</div>
-        <div class="to tg">✓ Containers — Docker, ECR, Compose</div>
-        <div class="to tg">✓ Observability — New Relic, CloudWatch</div>
-        <div class="to tg">✓ Incident Response &amp; Root Cause Analysis</div>
-        <div class="to tg">✓ Ansible, Terraform, Bash, Python</div>
-        <div style="display:flex;gap:.6rem;margin-top:.4rem"><span class="tp">$</span><span class="tc">echo $EDUCATION</span></div>
-        <div class="to tpk">B.Tech CSE — Vignan Institute, 2020</div>
-        <div style="display:flex;gap:.6rem;margin-top:.4rem"><span class="tp">$</span><span class="tc">echo $LANGUAGES</span></div>
-        <div class="to" style="color:var(--accent3)">English, Hindi, Telugu, Marathi</div>
-        <div style="display:flex;gap:.6rem;margin-top:.4rem"><span class="tp">$</span><span class="tc">█</span></div>
+        <div class="tl"><span class="tp">$</span><span class="tc">cat /etc/identity</span></div>
+        <div class="to cy">P Shanmukha Sai Praneeth</div>
+        <div class="tl" style="margin-top:.35rem"><span class="tp">$</span><span class="tc">systemctl status career</span></div>
+        <div class="to g">&#9679; Active: running since Apr 2021</div>
+        <div class="to" style="padding-left:2rem;">CGroup: Kensium Solutions</div>
+        <div class="tl" style="margin-top:.35rem"><span class="tp">$</span><span class="tc">cat /proc/specialties</span></div>
+        <div class="to g">&#10003; Multi-env AWS Infrastructure</div>
+        <div class="to g">&#10003; Jenkins / CodeBuild / Bitbucket CI/CD</div>
+        <div class="to g">&#10003; Docker / ECR / Compose Containers</div>
+        <div class="to g">&#10003; New Relic / CloudWatch Observability</div>
+        <div class="to g">&#10003; Fastly / Cloudflare / WAF Security</div>
+        <div class="to g">&#10003; Ansible / Bash / Python Automation</div>
+        <div class="tl" style="margin-top:.35rem"><span class="tp">$</span><span class="tc">echo $LANG</span></div>
+        <div class="to b">en, hi, te, mr</div>
+        <div class="tl" style="margin-top:.35rem"><span class="tp">$</span><span class="tc" id="c1">&#9608;</span></div>
       </div>
     </div>
   </div>
-</section>
+</div>
+</div>
 
 <!-- EXPERIENCE -->
-<section id="experience">
-  <div class="sec-tag">02 — Work Experience</div>
-  <h2 class="sec-h fu">Where I've Worked</h2>
-  <div class="exp-list">
-
-    <div class="exp-item fu">
-      <div class="exp-meta">
-        <div class="company">Kensium Solutions</div>
-        <div class="period">Apr 2021 — Jan 2026</div>
-        <div class="loc">Hyderabad, India</div>
-        <div style="margin-top:.8rem;display:flex;gap:.4rem;flex-wrap:wrap;">
-          <span class="tag a">Full-Time</span>
-          <span class="tag c">5 Years</span>
+<div id="experience" class="sec-outer">
+<div class="sec-inner">
+  <div class="fi"><div class="sec-pre">02 &mdash; experience</div><h2 class="sec-h">Where I've <span>Worked</span></h2></div>
+  <div class="exp-grid fi">
+    <div class="exp-nav">
+      <button class="exp-tab active" onclick="switchExp(0,this)">Kensium Solutions</button>
+      <button class="exp-tab" onclick="switchExp(1,this)">Maavi</button>
+    </div>
+    <div class="exp-detail">
+      <div class="exp-panel active" id="ep0">
+        <div class="exp-co">Kensium Solutions</div>
+        <div class="exp-role">DevOps Support Engineer</div>
+        <div class="exp-meta">
+          <span class="eb g">Apr 2021 &mdash; Jan 2026</span>
+          <span class="eb y">Full-Time</span>
+          <span class="eb b">Hyderabad</span>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi"><div class="kpi-n">99.9%</div><div class="kpi-l">Production Uptime</div></div>
+          <div class="kpi"><div class="kpi-n r">30%</div><div class="kpi-l">Faster Releases</div></div>
+          <div class="kpi"><div class="kpi-n b">25%</div><div class="kpi-l">Cost Savings</div></div>
+          <div class="kpi"><div class="kpi-n y">60+</div><div class="kpi-l">Automation Scripts</div></div>
+          <div class="kpi"><div class="kpi-n">10+</div><div class="kpi-l">Client Recognitions</div></div>
+          <div class="kpi"><div class="kpi-n r">10+</div><div class="kpi-l">Client Environments</div></div>
+        </div>
+        <div class="resp-grid">
+          <div class="ri"><strong>Infrastructure</strong> &mdash; Multi-env Dev/UAT/Stage/Prod on Linux &amp; AWS with proactive patch management.</div>
+          <div class="ri"><strong>CI/CD</strong> &mdash; Jenkins, CodeBuild, Bitbucket Pipelines cutting release cycles by 30%.</div>
+          <div class="ri"><strong>Containers</strong> &mdash; Docker multi-stage &amp; Alpine builds, ECR deployments with health checks.</div>
+          <div class="ri"><strong>Incidents</strong> &mdash; P0/P1 resolution: Nginx, PHP-FPM, MySQL, Redis, RabbitMQ, Elasticsearch, CDN.</div>
+          <div class="ri"><strong>Security</strong> &mdash; Fastly VCL, Cloudflare WAF, IP/ASN filtering, automated bot mitigation.</div>
+          <div class="ri"><strong>Observability</strong> &mdash; New Relic + CloudWatch stacks with SLA-breach alerting.</div>
+          <div class="ri"><strong>DR</strong> &mdash; Backup via mysqldump, RDS snapshots, Rclone, S3 with defined RTO/RPO.</div>
+          <div class="ri"><strong>Automation</strong> &mdash; Jira SLA alerts, SSL renewal, Power Automate workflows.</div>
+        </div>
+        <div class="tech-section">
+          <div class="tl-label">Stack</div>
+          <div class="chips">
+            <span class="chip a">Jenkins</span><span class="chip a">CodeBuild</span><span class="chip a">Bitbucket</span>
+            <span class="chip b">EC2</span><span class="chip b">RDS</span><span class="chip b">S3</span><span class="chip b">Route 53</span><span class="chip b">CloudWatch</span>
+            <span class="chip r">Docker</span><span class="chip r">ECR</span>
+            <span class="chip">Nginx</span><span class="chip">New Relic</span><span class="chip">Fastly</span><span class="chip">Cloudflare</span>
+            <span class="chip">Ansible</span><span class="chip">Bash</span><span class="chip">Python</span><span class="chip">Magento</span>
+          </div>
         </div>
       </div>
-      <div class="exp-content">
-        <div class="role">DevOps Support Engineer</div>
-        <ul>
-          <li>Engineered multi-environment infrastructure (Dev, UAT, Staging, Production) on Linux servers and AWS, ensuring <strong>99.9% system uptime</strong> through proactive patch management and real-time CloudWatch monitoring.</li>
-          <li>Architected and implemented CI/CD pipelines using <strong>Jenkins, AWS CodeBuild, and Bitbucket Pipelines</strong>, reducing release cycle time by <strong>30%</strong> via automated build, testing, and deployment.</li>
-          <li>Developed <strong>60+ automation scripts and workflows</strong> (Bash, Python, Power Automate, Docker) across 10+ client environments, eliminating manual tasks and increasing operational efficiency by 25%.</li>
-          <li>Diagnosed and resolved complex production incidents involving <strong>Nginx, PHP-FPM, MySQL, Redis, RabbitMQ, Elasticsearch, and CDN layers</strong>; produced detailed root cause analyses.</li>
-          <li>Containerized services using Docker multi-stage builds and Alpine images; deployed via <strong>Amazon ECR and Docker Compose</strong> with health checks and scheduled validation jobs.</li>
-          <li>Configured <strong>Fastly VCL and Cloudflare rules</strong> for caching optimisation; enhanced perimeter security with WAF policies, IP/ASN filtering, and automated bot mitigation.</li>
-          <li>Deployed <strong>New Relic and AWS CloudWatch</strong> observability stacks for real-time dashboards and SLA-breach alerting across all managed environments.</li>
-          <li>Delivered backup and DR solutions using mysqldump, RDS snapshots, Rclone (OneDrive), and S3 with defined <strong>RTO/RPO targets</strong>.</li>
-          <li>Automated <strong>Jira SLA-breach alerts, SSL renewal workflows</strong>, and cross-team notifications using Power Automate and JQL dashboards.</li>
-          <li>Served as primary technical liaison for clients, coordinating with hosting partners (Webscale, Nexcess, Magento Cloud) to resolve escalations and achieve SLA targets.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="exp-item fu">
-      <div class="exp-meta">
-        <div class="company">Maavi</div>
-        <div class="period">Jan 2020 — Jun 2020</div>
-        <div class="loc">India</div>
-        <div style="margin-top:.8rem;display:flex;gap:.4rem;flex-wrap:wrap;">
-          <span class="tag b">Internship</span>
-          <span class="tag">6 Months</span>
+      <div class="exp-panel" id="ep1">
+        <div class="exp-co">Maavi</div>
+        <div class="exp-role">System Engineer</div>
+        <div class="exp-meta">
+          <span class="eb g">Jan 2020 &mdash; Jun 2020</span>
+          <span class="eb y">Full-Time</span>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi"><div class="kpi-n g">15%</div><div class="kpi-l">Downtime Reduction</div></div>
+          <div class="kpi"><div class="kpi-n b">3+hrs</div><div class="kpi-l">Weekly Time Saved</div></div>
+          <div class="kpi"><div class="kpi-n y">99%+</div><div class="kpi-l">Data Availability</div></div>
+        </div>
+        <div class="resp-grid">
+          <div class="ri"><strong>NOC Operations</strong> &mdash; 24&#215;7 monitoring of Linux and Windows servers ensuring SLA compliance.</div>
+          <div class="ri"><strong>Incidents</strong> &mdash; CPU, memory, disk, service issues reducing system downtime by 15%.</div>
+          <div class="ri"><strong>Automation</strong> &mdash; Shell scripts for daily health checks saving 3+ hours per week.</div>
+          <div class="ri"><strong>Backup</strong> &mdash; Enterprise recovery via Veeam and Avamar achieving 99%+ data availability.</div>
+          <div class="ri"><strong>File Services</strong> &mdash; NFS, SAMBA, FTP with user access controls across environments.</div>
+        </div>
+        <div class="tech-section">
+          <div class="tl-label">Stack</div>
+          <div class="chips">
+            <span class="chip a">Linux</span><span class="chip a">Windows Server</span>
+            <span class="chip b">Veeam</span><span class="chip b">Avamar</span>
+            <span class="chip">NFS</span><span class="chip">SAMBA</span><span class="chip">FTP</span><span class="chip">Shell Scripting</span>
+          </div>
         </div>
       </div>
-      <div class="exp-content">
-        <div class="role">System Engineer</div>
-        <ul>
-          <li>Maintained Linux and Windows servers in a <strong>24×7 NOC environment</strong>, ensuring high availability and SLA compliance.</li>
-          <li>Resolved CPU, memory, disk, and service incidents, <strong>reducing system downtime by 15%</strong>.</li>
-          <li>Automated daily health checks using shell scripts, <strong>saving 3+ hours</strong> of manual monitoring effort per week.</li>
-          <li>Administered enterprise backup solutions using <strong>Veeam and Avamar</strong>, achieving 99%+ data availability.</li>
-          <li>Managed NFS, SAMBA, and FTP file sharing services with user access controls across multiple environments.</li>
-        </ul>
-      </div>
     </div>
-
   </div>
-</section>
+</div>
+</div>
 
 <!-- PROJECTS -->
-<section id="projects">
-  <div class="sec-tag">03 — Projects & Work</div>
-  <h2 class="sec-h fu">What I've Built</h2>
-  <div class="proj-grid fu">
-
-    <!-- FEATURED -->
-    <div class="proj-card wide">
-      <div>
-        <div class="p-num">Featured / 01</div>
-        <div class="p-title">Riddles Jewelry — End-to-End DevOps</div>
-        <p class="p-desc">Led full DevOps lifecycle for Riddles Jewelry ecommerce platform — improving performance and user engagement by 30% while cutting operational costs by 25%. Built Jenkins CI/CD pipeline for staging and production PWA via Generic Webhook Trigger and Bitbucket push events.</p>
-        <div class="p-tags">
-          <span class="tag a">Jenkins</span><span class="tag a">Bitbucket Pipelines</span>
-          <span class="tag b">PWA</span><span class="tag c">Magento</span>
-          <span class="tag">Office 365</span><span class="tag">Zero-Downtime</span>
-        </div>
-        <a href="#" class="p-link">View Case Study →</a>
-      </div>
-      <div class="pipe-vis">
-        <div class="pipeline">
-          <div class="ps"><div class="pb done">BUILD</div><div>✓</div></div>
-          <div class="pa">→</div>
-          <div class="ps"><div class="pb done">TEST</div><div>✓</div></div>
-          <div class="pa">→</div>
-          <div class="ps"><div class="pb act">STAGE</div><div style="color:var(--accent)">●</div></div>
-          <div class="pa">→</div>
-          <div class="ps"><div class="pb">PROD</div><div style="color:var(--muted)">○</div></div>
-        </div>
-      </div>
+<div id="projects" class="sec-outer alt">
+<div class="sec-inner">
+  <div class="fi"><div class="sec-pre">03 &mdash; projects</div><h2 class="sec-h">What I've <span>Built</span></h2></div>
+  <div class="proj-grid fi">
+    <div class="pc wide">
+      <div class="p-n">FEATURED / 01</div>
+      <div class="p-ico">&#128640;</div>
+      <div class="p-title">Riddles Jewelry &mdash; End-to-End DevOps</div>
+      <p class="p-desc">Led full DevOps lifecycle for Riddles Jewelry ecommerce platform &mdash; improving performance and user engagement by 30% while cutting costs by 25%. Jenkins CI/CD pipeline for PWA via Generic Webhook Trigger, Bitbucket push events, and Office 365 release notifications. Security hardening with zero-downtime go-lives.</p>
+      <div class="p-tags"><span class="chip a">Jenkins</span><span class="chip a">Bitbucket</span><span class="chip b">PWA</span><span class="chip b">Magento</span><span class="chip r">WAF</span><span class="chip">Office 365</span><span class="chip">Zero-Downtime</span></div>
     </div>
-
-    <div class="proj-card">
-      <div class="p-num">02</div>
-      <div class="p-icon">📊</div>
-      <div class="p-title">Observability Stack Deployment</div>
-      <p class="p-desc">Deployed New Relic and AWS CloudWatch observability stacks across 10+ client environments with real-time dashboards, SLA-breach alerting, and incident triage workflows.</p>
-      <div class="p-tags"><span class="tag a">New Relic</span><span class="tag a">CloudWatch</span><span class="tag c">SLA Alerting</span><span class="tag">Dashboards</span></div>
-      <a href="#" class="p-link">View Details →</a>
+    <div class="pc">
+      <div class="p-n">02</div><div class="p-ico">&#128202;</div>
+      <div class="p-title">Observability Stack</div>
+      <p class="p-desc">New Relic + CloudWatch across 10+ client environments &mdash; real-time dashboards, SLA-breach alerting, and full incident triage workflows.</p>
+      <div class="p-tags"><span class="chip a">New Relic</span><span class="chip a">CloudWatch</span><span class="chip b">SLA Alerting</span></div>
     </div>
-
-    <div class="proj-card">
-      <div class="p-num">03</div>
-      <div class="p-icon">☁️</div>
+    <div class="pc">
+      <div class="p-n">03</div><div class="p-ico">&#9729;&#65039;</div>
       <div class="p-title">Multi-Env AWS Infrastructure</div>
-      <p class="p-desc">Architected and managed Dev, UAT, Staging, and Production environments on AWS using EC2, RDS, S3, Route 53, VPC and IAM — achieving 99.9% uptime across all Magento deployments.</p>
-      <div class="p-tags"><span class="tag a">AWS EC2</span><span class="tag a">RDS</span><span class="tag b">Route 53</span><span class="tag c">IAM</span><span class="tag">VPC</span></div>
-      <a href="#" class="p-link">View Details →</a>
+      <p class="p-desc">Dev/UAT/Stage/Prod on AWS &mdash; EC2, RDS, S3, Route 53, VPC, IAM. 99.9% uptime across all Magento deployments.</p>
+      <div class="p-tags"><span class="chip b">EC2</span><span class="chip b">RDS</span><span class="chip b">Route 53</span><span class="chip">VPC</span></div>
     </div>
-
-    <div class="proj-card">
-      <div class="p-num">04</div>
-      <div class="p-icon">🔐</div>
-      <div class="p-title">Security & WAF Hardening</div>
-      <p class="p-desc">Implemented IP-DB log analysis, Fastly VCL, Cloudflare WAF rules, IP/ASN filtering, and automated mitigation of malicious bot traffic across Kensium client environments.</p>
-      <div class="p-tags"><span class="tag b">WAF</span><span class="tag">Fastly VCL</span><span class="tag a">Cloudflare</span><span class="tag c">Bot Mitigation</span></div>
-      <a href="#" class="p-link">View Details →</a>
+    <div class="pc">
+      <div class="p-n">04</div><div class="p-ico">&#128272;</div>
+      <div class="p-title">Security &amp; WAF Hardening</div>
+      <p class="p-desc">Fastly VCL rules, Cloudflare WAF, IP/ASN filtering, automated malicious bot traffic mitigation across all client environments.</p>
+      <div class="p-tags"><span class="chip r">WAF</span><span class="chip">Fastly VCL</span><span class="chip a">Cloudflare</span></div>
     </div>
-
-    <div class="proj-card">
-      <div class="p-num">05</div>
-      <div class="p-icon">🤖</div>
+    <div class="pc">
+      <div class="p-n">05</div><div class="p-ico">&#129302;</div>
       <div class="p-title">60+ Automation Workflows</div>
-      <p class="p-desc">Developed 60+ automation scripts across 10+ client environments using Bash, Python, Docker and Power Automate — including Jira SLA alerts, SSL renewal workflows, and health-check pipelines.</p>
-      <div class="p-tags"><span class="tag a">Bash</span><span class="tag a">Python</span><span class="tag c">Power Automate</span><span class="tag b">Jira</span></div>
-      <a href="#" class="p-link">View Details →</a>
+      <p class="p-desc">Bash, Python, Docker, Power Automate &mdash; Jira SLA alerts, SSL auto-renewal, health checks, cross-team notifications at scale.</p>
+      <div class="p-tags"><span class="chip a">Bash</span><span class="chip a">Python</span><span class="chip b">Power Automate</span><span class="chip">Jira</span></div>
     </div>
-
-    <div class="proj-card">
-      <div class="p-num">06</div>
-      <div class="p-icon">🐳</div>
+    <div class="pc">
+      <div class="p-n">06</div><div class="p-ico">&#128051;</div>
       <div class="p-title">Container Modernisation</div>
-      <p class="p-desc">Containerized services using Docker multi-stage builds and Alpine images, deployed via Amazon ECR and Docker Compose with health checks, scheduled validation jobs, and K6 load-testing.</p>
-      <div class="p-tags"><span class="tag a">Docker</span><span class="tag a">ECR</span><span class="tag b">K6 Load Testing</span><span class="tag c">Compose</span></div>
-      <a href="#" class="p-link">View Details →</a>
+      <p class="p-desc">Docker multi-stage Alpine builds via ECR + Compose. Health checks, scheduled validation, K6 load-testing before peak events.</p>
+      <div class="p-tags"><span class="chip a">Docker</span><span class="chip b">ECR</span><span class="chip r">K6</span><span class="chip">Compose</span></div>
     </div>
-
   </div>
-</section>
+</div>
+</div>
 
 <!-- SKILLS -->
-<section id="skills">
-  <div class="sec-tag">04 — Skills</div>
-  <h2 class="sec-h fu">My Toolbox</h2>
-  <div class="skills-wrap">
-    <div class="skills-left fu">
-      <p>Deep expertise across the full DevOps lifecycle — from code to cloud, build to production support.</p>
-      <p>Specialised in ecommerce infrastructure, Magento ecosystems, and keeping high-traffic platforms resilient under load.</p>
-      <div class="chips">
-        <span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip">Bitbucket Pipelines</span>
-        <span class="chip">AWS CodeBuild</span><span class="chip">Docker</span><span class="chip">ECR</span>
-        <span class="chip">Nginx</span><span class="chip">PHP-FPM</span><span class="chip">MySQL</span>
-        <span class="chip">Redis</span><span class="chip">RabbitMQ</span><span class="chip">Elasticsearch</span>
-        <span class="chip">Ansible</span><span class="chip">Bash</span><span class="chip">Python</span>
-        <span class="chip">PowerShell</span><span class="chip">YAML</span><span class="chip">SQL</span>
-        <span class="chip">New Relic</span><span class="chip">CloudWatch</span><span class="chip">Fastly</span>
-        <span class="chip">Cloudflare</span><span class="chip">Magento</span><span class="chip">JIRA</span>
-        <span class="chip">SonarQube</span><span class="chip">GitLab</span><span class="chip">Power Automate</span>
+<div id="skills" class="sec-outer">
+<div class="sec-inner">
+  <div class="fi"><div class="sec-pre">04 &mdash; skills</div><h2 class="sec-h">My <span>Toolbox</span></h2></div>
+  <div class="skills-grid fi">
+    <div class="sk-blk">
+      <div class="sk-t">AWS Cloud</div>
+      <div class="sk-list">
+        <div class="sk-row"><div class="sk-name">EC2 / VPC / IAM</div><div class="sk-bar"><div class="sk-fill g" data-w=".93"></div></div><div class="sk-pct">93%</div></div>
+        <div class="sk-row"><div class="sk-name">RDS / S3 / ECR</div><div class="sk-bar"><div class="sk-fill g" data-w=".90"></div></div><div class="sk-pct">90%</div></div>
+        <div class="sk-row"><div class="sk-name">Route 53 / CDN</div><div class="sk-bar"><div class="sk-fill g" data-w=".88"></div></div><div class="sk-pct">88%</div></div>
+        <div class="sk-row"><div class="sk-name">CloudWatch</div><div class="sk-bar"><div class="sk-fill g" data-w=".91"></div></div><div class="sk-pct">91%</div></div>
+        <div class="sk-row"><div class="sk-name">Secret Manager</div><div class="sk-bar"><div class="sk-fill g" data-w=".85"></div></div><div class="sk-pct">85%</div></div>
       </div>
     </div>
-    <div class="skills-right fu">
-      <div>
-        <div class="sk-cat-title">AWS Cloud Services</div>
-        <div class="sk-bars">
-          <div class="sk-row"><div class="sk-lbl">EC2 / VPC / IAM</div><div class="sk-track"><div class="sk-fill c1" data-w=".93"></div></div><div class="sk-pct">93%</div></div>
-          <div class="sk-row"><div class="sk-lbl">RDS / S3 / ECR</div><div class="sk-track"><div class="sk-fill c1" data-w=".90"></div></div><div class="sk-pct">90%</div></div>
-          <div class="sk-row"><div class="sk-lbl">Route 53 / CDN</div><div class="sk-track"><div class="sk-fill c1" data-w=".88"></div></div><div class="sk-pct">88%</div></div>
-          <div class="sk-row"><div class="sk-lbl">CloudWatch</div><div class="sk-track"><div class="sk-fill c1" data-w=".91"></div></div><div class="sk-pct">91%</div></div>
-        </div>
+    <div class="sk-blk">
+      <div class="sk-t">CI/CD &amp; Containers</div>
+      <div class="sk-list">
+        <div class="sk-row"><div class="sk-name">Jenkins</div><div class="sk-bar"><div class="sk-fill r" data-w=".95"></div></div><div class="sk-pct">95%</div></div>
+        <div class="sk-row"><div class="sk-name">Docker / ECR</div><div class="sk-bar"><div class="sk-fill r" data-w=".90"></div></div><div class="sk-pct">90%</div></div>
+        <div class="sk-row"><div class="sk-name">Bitbucket / Git</div><div class="sk-bar"><div class="sk-fill r" data-w=".92"></div></div><div class="sk-pct">92%</div></div>
+        <div class="sk-row"><div class="sk-name">GitHub Actions</div><div class="sk-bar"><div class="sk-fill r" data-w=".80"></div></div><div class="sk-pct">80%</div></div>
+        <div class="sk-row"><div class="sk-name">SonarQube</div><div class="sk-bar"><div class="sk-fill r" data-w=".78"></div></div><div class="sk-pct">78%</div></div>
       </div>
-      <div>
-        <div class="sk-cat-title">CI/CD & Automation</div>
-        <div class="sk-bars">
-          <div class="sk-row"><div class="sk-lbl">Jenkins</div><div class="sk-track"><div class="sk-fill c2" data-w=".95"></div></div><div class="sk-pct">95%</div></div>
-          <div class="sk-row"><div class="sk-lbl">Bash / Python</div><div class="sk-track"><div class="sk-fill c2" data-w=".92"></div></div><div class="sk-pct">92%</div></div>
-          <div class="sk-row"><div class="sk-lbl">Bitbucket / Git</div><div class="sk-track"><div class="sk-fill c2" data-w=".90"></div></div><div class="sk-pct">90%</div></div>
-          <div class="sk-row"><div class="sk-lbl">Docker / ECR</div><div class="sk-track"><div class="sk-fill c2" data-w=".88"></div></div><div class="sk-pct">88%</div></div>
-        </div>
+    </div>
+    <div class="sk-blk">
+      <div class="sk-t">Security &amp; Monitoring</div>
+      <div class="sk-list">
+        <div class="sk-row"><div class="sk-name">New Relic</div><div class="sk-bar"><div class="sk-fill b" data-w=".89"></div></div><div class="sk-pct">89%</div></div>
+        <div class="sk-row"><div class="sk-name">WAF / Cloudflare</div><div class="sk-bar"><div class="sk-fill b" data-w=".87"></div></div><div class="sk-pct">87%</div></div>
+        <div class="sk-row"><div class="sk-name">Fastly VCL</div><div class="sk-bar"><div class="sk-fill b" data-w=".84"></div></div><div class="sk-pct">84%</div></div>
+        <div class="sk-row"><div class="sk-name">SSL/TLS</div><div class="sk-bar"><div class="sk-fill b" data-w=".92"></div></div><div class="sk-pct">92%</div></div>
+        <div class="sk-row"><div class="sk-name">K6 Load Testing</div><div class="sk-bar"><div class="sk-fill b" data-w=".80"></div></div><div class="sk-pct">80%</div></div>
       </div>
-      <div>
-        <div class="sk-cat-title">Observability & Security</div>
-        <div class="sk-bars">
-          <div class="sk-row"><div class="sk-lbl">New Relic</div><div class="sk-track"><div class="sk-fill c3" data-w=".89"></div></div><div class="sk-pct">89%</div></div>
-          <div class="sk-row"><div class="sk-lbl">WAF / Cloudflare</div><div class="sk-track"><div class="sk-fill c3" data-w=".87"></div></div><div class="sk-pct">87%</div></div>
-          <div class="sk-row"><div class="sk-lbl">Ansible</div><div class="sk-track"><div class="sk-fill c3" data-w=".85"></div></div><div class="sk-pct">85%</div></div>
-          <div class="sk-row"><div class="sk-lbl">Linux Admin</div><div class="sk-track"><div class="sk-fill c3" data-w=".96"></div></div><div class="sk-pct">96%</div></div>
-        </div>
+    </div>
+    <div class="sk-blk">
+      <div class="sk-t">Scripting &amp; IaC</div>
+      <div class="sk-list">
+        <div class="sk-row"><div class="sk-name">Linux Admin</div><div class="sk-bar"><div class="sk-fill y" data-w=".96"></div></div><div class="sk-pct">96%</div></div>
+        <div class="sk-row"><div class="sk-name">Bash Scripting</div><div class="sk-bar"><div class="sk-fill y" data-w=".93"></div></div><div class="sk-pct">93%</div></div>
+        <div class="sk-row"><div class="sk-name">Python</div><div class="sk-bar"><div class="sk-fill y" data-w=".82"></div></div><div class="sk-pct">82%</div></div>
+        <div class="sk-row"><div class="sk-name">Ansible</div><div class="sk-bar"><div class="sk-fill y" data-w=".85"></div></div><div class="sk-pct">85%</div></div>
+        <div class="sk-row"><div class="sk-name">PowerShell</div><div class="sk-bar"><div class="sk-fill y" data-w=".78"></div></div><div class="sk-pct">78%</div></div>
+      </div>
+    </div>
+    <div class="sk-blk">
+      <div class="sk-t">Platforms</div>
+      <div class="sk-list">
+        <div class="sk-row"><div class="sk-name">Magento</div><div class="sk-bar"><div class="sk-fill g" data-w=".90"></div></div><div class="sk-pct">90%</div></div>
+        <div class="sk-row"><div class="sk-name">Nginx / PHP-FPM</div><div class="sk-bar"><div class="sk-fill g" data-w=".92"></div></div><div class="sk-pct">92%</div></div>
+        <div class="sk-row"><div class="sk-name">MySQL / Redis</div><div class="sk-bar"><div class="sk-fill g" data-w=".86"></div></div><div class="sk-pct">86%</div></div>
+        <div class="sk-row"><div class="sk-name">RabbitMQ / ES</div><div class="sk-bar"><div class="sk-fill g" data-w=".82"></div></div><div class="sk-pct">82%</div></div>
+        <div class="sk-row"><div class="sk-name">Power Automate</div><div class="sk-bar"><div class="sk-fill g" data-w=".84"></div></div><div class="sk-pct">84%</div></div>
+      </div>
+    </div>
+    <div class="sk-blk">
+      <div class="sk-t">Operations</div>
+      <div class="sk-list">
+        <div class="sk-row"><div class="sk-name">Incident Mgmt</div><div class="sk-bar"><div class="sk-fill r" data-w=".95"></div></div><div class="sk-pct">95%</div></div>
+        <div class="sk-row"><div class="sk-name">JIRA / SLA</div><div class="sk-bar"><div class="sk-fill r" data-w=".91"></div></div><div class="sk-pct">91%</div></div>
+        <div class="sk-row"><div class="sk-name">DNS / CDN</div><div class="sk-bar"><div class="sk-fill r" data-w=".88"></div></div><div class="sk-pct">88%</div></div>
+        <div class="sk-row"><div class="sk-name">DR / Backup</div><div class="sk-bar"><div class="sk-fill r" data-w=".87"></div></div><div class="sk-pct">87%</div></div>
+        <div class="sk-row"><div class="sk-name">GitLab</div><div class="sk-bar"><div class="sk-fill r" data-w=".89"></div></div><div class="sk-pct">89%</div></div>
       </div>
     </div>
   </div>
-</section>
+</div>
+</div>
 
 <!-- ACHIEVEMENTS -->
-<section id="achievements">
-  <div class="sec-tag">05 — Key Achievements</div>
-  <h2 class="sec-h fu">By the Numbers</h2>
-  <div class="ach-grid fu">
-    <div class="ach-card"><div class="ach-num c1">99.9%</div><div class="ach-label">Infrastructure uptime across all Magento Production environments over 5-year tenure</div></div>
-    <div class="ach-card"><div class="ach-num c2">30%</div><div class="ach-label">Reduction in release cycle time through CI/CD pipeline optimisation</div></div>
-    <div class="ach-card"><div class="ach-num c3">25%</div><div class="ach-label">Cost savings via infrastructure optimisation and automation across client environments</div></div>
-    <div class="ach-card"><div class="ach-num c4">10+</div><div class="ach-label">Cross-team and client recognitions (2022–2024) for reliability and incident-response excellence</div></div>
+<div id="achievements" class="sec-outer alt">
+<div class="sec-inner">
+  <div class="fi"><div class="sec-pre">05 &mdash; achievements</div><h2 class="sec-h">By the <span>Numbers</span></h2></div>
+  <div class="kpi-big fi">
+    <div class="kb"><div class="kb-n g">99.9%</div><div class="kb-l">Uptime across all Magento Production environments over 5-year tenure</div></div>
+    <div class="kb"><div class="kb-n r">30%</div><div class="kb-l">Reduction in release cycle time through CI/CD pipeline optimisation</div></div>
+    <div class="kb"><div class="kb-n b">25%</div><div class="kb-l">Cost savings via infrastructure optimisation across client environments</div></div>
+    <div class="kb"><div class="kb-n y">10+</div><div class="kb-l">Cross-team &amp; client recognitions 2022&ndash;2024 for incident-response excellence</div></div>
   </div>
-</section>
+  <div class="gandalf fi">
+    <img class="gimg" src="shareable-graphic.png" alt="Lakera Gandalf Badge"/>
+    <div>
+      <div class="g-title">&#129497; Lakera Gandalf &mdash; Tongue Tied Adventure</div>
+      <div class="g-sub">Completed the Lakera AI security challenge &mdash; a prompt injection and adversarial AI hacking gauntlet. Successfully bypassed all Gandalf's defences, demonstrating deep understanding of LLM vulnerabilities, jailbreak techniques, and AI red-teaming methodologies. A niche but critical frontier in modern DevSecOps.</div>
+      <div class="chips">
+        <span class="chip b">AI Red-Teaming</span>
+        <span class="chip b">Prompt Injection</span>
+        <span class="chip b">LLM Security</span>
+        <span class="chip b">Adversarial AI</span>
+        <span class="chip b">DevSecOps</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
 
 <!-- CONTACT -->
-<section id="contact">
-  <div class="sec-tag">06 — Contact</div>
-  <div class="contact-inner">
-    <h2 class="contact-h fu">Let's Build<br><span class="hl">Something Great.</span></h2>
-    <p class="contact-sub fu">Open to new opportunities, interesting engineering challenges, and collaborations. Whether it's a production fire or a long-term infrastructure project — I'm ready.</p>
-    <div class="contact-links fu">
-      <a href="mailto:saipraneeth3722@gmail.com" class="c-link em">✉ saipraneeth3722@gmail.com</a>
-      <a href="tel:+919618824355" class="c-link ph">📞 +91-9618824355</a>
-      <a href="https://linkedin.com/in/yourprofile" target="_blank" class="c-link li">in LinkedIn</a>
-      <a href="https://github.com/OmniShenron" target="_blank" class="c-link gh">⌥ GitHub</a>
-    </div>
-    <div class="cf fu">
-      <div class="cf-row">
-        <div class="cf-field"><label>Name</label><input id="fn" type="text" placeholder="Your Name"/></div>
-        <div class="cf-field"><label>Email</label><input id="fe" type="email" placeholder="your@email.com"/></div>
+<div id="contact" class="sec-outer">
+<div class="sec-inner">
+  <div class="fi"><div class="sec-pre">06 &mdash; contact</div><h2 class="sec-h">Get In <span>Touch</span></h2></div>
+  <div class="contact-grid fi">
+    <div>
+      <div class="c-h">Let's Build<br><span class="hl">Something Great.</span></div>
+      <p class="c-sub">Open to new opportunities, engineering challenges, and collaborations. Whether it's a production fire or a long-term infrastructure project &mdash; I'm ready.</p>
+      <div class="c-links">
+        <a href="mailto:saipraneeth3722@gmail.com" class="c-link"><span class="c-ico">&#9993;</span> saipraneeth3722@gmail.com</a>
+        <a href="tel:+919618824355" class="c-link"><span class="c-ico">&#128222;</span> +91-9618824355</a>
+        <a href="https://www.linkedin.com/in/shanmukha-sai-praneeth-a14047136/" target="_blank" class="c-link"><span class="c-ico">in</span> shanmukha-sai-praneeth</a>
+        <a href="https://github.com/OmniShenron" target="_blank" class="c-link"><span class="c-ico">&#9737;</span> github.com/OmniShenron</a>
       </div>
-      <div class="cf-field"><label>Message</label><textarea id="fm" rows="4" placeholder="Tell me about your project or opportunity..."></textarea></div>
-      <div><button class="btn-p" onclick="sendForm()">Send Message</button></div>
-      <div class="cf-status" id="fst"></div>
+    </div>
+    <div class="term">
+      <div class="term-bar"><div class="tb-d"><div class="tbd r"></div><div class="tbd y"></div><div class="tbd g2"></div></div><div class="tb-t">contact.sh</div></div>
+      <div class="term-body">
+        <div class="tl"><span class="tp">$</span><span class="tc">./ping_me.sh</span></div>
+        <div class="to g">&#10003; Available for new opportunities</div>
+        <div class="to g">&#10003; Open to remote &amp; hybrid roles</div>
+        <div class="to g">&#10003; Response time: &lt; 24 hours</div>
+        <div class="tl" style="margin-top:.5rem"><span class="tp">$</span><span class="tc">cat wanted.txt</span></div>
+        <div class="to cy">&#8594; DevOps / SRE Engineering</div>
+        <div class="to cy">&#8594; Cloud Infrastructure (AWS/Azure)</div>
+        <div class="to cy">&#8594; Platform Engineering</div>
+        <div class="to cy">&#8594; Production Support Leadership</div>
+        <div class="tl" style="margin-top:.5rem"><span class="tp">$</span><span class="tc">echo $LOCATION</span></div>
+        <div class="to b">Hyderabad, India (remote-friendly)</div>
+        <div class="tl" style="margin-top:.5rem"><span class="tp">$</span><span class="tc">curl -X POST /api/hire</span></div>
+        <div class="to g">200 OK &mdash; Let's talk &#128640;</div>
+        <div class="tl" style="margin-top:.35rem"><span class="tp">$</span><span class="tc" id="c2">&#9608;</span></div>
+      </div>
     </div>
   </div>
-</section>
+</div>
+</div>
 
 <footer>
-  <p>© 2026 <span class="fd">●</span> P Shanmukha Sai Praneeth</p>
-  <p>DevOps & SRE Engineer <span class="fd">●</span> Kensium Solutions</p>
+  <p>&copy; 2026 <span>Shanmukha Sai Praneeth</span> &mdash; All systems operational</p>
+  <p>DevOps &amp; SRE <span>&#9679;</span> Kensium Solutions</p>
 </footer>
 
 <script>
-// CURSOR
-const cur=document.getElementById('cur'),curR=document.getElementById('curR');
+const canvas=document.getElementById('matrix'),ctx=canvas.getContext('2d');
+function rsz(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}rsz();
+window.addEventListener('resize',rsz);
+const chars='01アイウエオカキクサシスセソタチツテナニヌネハヒフヘマミムメヤユラリルレワ';
+const cols=Math.floor(window.innerWidth/16),drops=Array(cols).fill(1);
+function dm(){ctx.fillStyle='rgba(3,6,3,.05)';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle='#00ff41';ctx.font='13px Share Tech Mono';drops.forEach((y,i)=>{ctx.fillText(chars[Math.floor(Math.random()*chars.length)],i*16,y*16);if(y*16>canvas.height&&Math.random()>.975)drops[i]=0;drops[i]++;});}
+setInterval(dm,55);
+const cur=document.getElementById('cur'),curDot=document.getElementById('curDot');
 let mx=0,my=0,rx=0,ry=0;
 document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
-(function anim(){
-  cur.style.transform=`translate(${mx-4}px,${my-4}px)`;
-  rx+=(mx-rx)*.14;ry+=(my-ry)*.14;
-  curR.style.transform=`translate(${rx-16}px,${ry-16}px)`;
-  requestAnimationFrame(anim);
-})();
-
-// TYPEWRITER
-const phrases=['DevOps Support Engineer @ Kensium Solutions','Site Reliability Engineer','Linux Infrastructure Specialist','CI/CD Pipeline Architect','Magento Production Support Expert','Keeping ecommerce platforms alive 24/7'];
-let pi=0,ci=0,del=false;
-const tel=document.getElementById('typed');
-function type(){
-  const p=phrases[pi];
-  if(!del){tel.textContent=p.slice(0,++ci);if(ci===p.length){del=true;setTimeout(type,2200);return;}}
-  else{tel.textContent=p.slice(0,--ci);if(ci===0){del=false;pi=(pi+1)%phrases.length;}}
-  setTimeout(type,del?38:68);
-}
-setTimeout(type,800);
-
-// FADE UP
-const fobs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:.12});
-document.querySelectorAll('.fu').forEach(el=>fobs.observe(el));
-
-// SKILL BARS
-const sobs=new IntersectionObserver(es=>{
-  es.forEach(e=>{
-    if(e.isIntersecting){
-      e.target.querySelectorAll('.sk-fill').forEach((b,i)=>{
-        setTimeout(()=>{b.style.width=(b.dataset.w*100)+'%';b.classList.add('animated');},i*120);
-      });
-    }
-  });
-},{threshold:.25});
-document.querySelectorAll('.skills-right').forEach(el=>sobs.observe(el));
-
-// PIPELINE ANIM
-setInterval(()=>{
-  const bs=document.querySelectorAll('.pb');
-  bs.forEach(b=>b.classList.remove('act','done'));
-  const idx=Math.floor(Date.now()/1100)%4;
-  bs.forEach((b,i)=>{if(i<idx)b.classList.add('done');else if(i===idx)b.classList.add('act');});
-},350);
-
-// CONTACT FORM
-async function sendForm(){
-  const btn=event.target,st=document.getElementById('fst');
-  const n=document.getElementById('fn').value.trim();
-  const e=document.getElementById('fe').value.trim();
-  const m=document.getElementById('fm').value.trim();
-  if(!n||!e||!m){st.textContent='⚠ Please fill in all fields.';st.className='cf-status err';return;}
-  btn.textContent='Sending...';btn.style.opacity='.6';
-  try{
-    const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:n,email:e,message:m})});
-    const d=await r.json();
-    if(d.success){
-      st.textContent="✓ Message sent! I'll get back to you soon.";st.className='cf-status ok';
-      document.getElementById('fn').value='';document.getElementById('fe').value='';document.getElementById('fm').value='';
-    }else{st.textContent='✗ '+(d.error||'Something went wrong.');st.className='cf-status err';}
-  }catch{st.textContent='✗ Network error — please email directly.';st.className='cf-status err';}
-  btn.textContent='Send Message';btn.style.opacity='1';
-}
+(function a(){cur.style.transform='translate('+(mx-2)+'px,'+(my-9)+'px)';rx+=(mx-rx)*.12;ry+=(my-ry)*.12;curDot.style.transform='translate('+(rx-10)+'px,'+(ry-10)+'px)';requestAnimationFrame(a);})();
+const phrases=['DevOps Support Engineer @ Kensium Solutions_','Site Reliability Engineer_','Linux Infrastructure Architect_','Magento Production Support Specialist_','CI/CD Pipeline Builder_','AI Security Researcher (Gandalf cleared)_'];
+let pi=0,ci=0,del=false;const tel=document.getElementById('typed');
+function type(){const p=phrases[pi];if(!del){tel.textContent=p.slice(0,++ci);if(ci===p.length){del=true;setTimeout(type,2000);return;}}else{tel.textContent=p.slice(0,--ci);if(ci===0){del=false;pi=(pi+1)%phrases.length;}}setTimeout(type,del?35:65);}
+setTimeout(type,600);
+const fo=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:.1});
+document.querySelectorAll('.fi').forEach(el=>fo.observe(el));
+const so=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.querySelectorAll('.sk-fill').forEach((b,i)=>{setTimeout(()=>{b.style.width=(b.dataset.w*100)+'%';b.classList.add('animated');},i*90);});});},{threshold:.2});
+document.querySelectorAll('.sk-blk').forEach(el=>so.observe(el));
+function switchExp(idx,el){document.querySelectorAll('.exp-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.exp-tab').forEach(n=>n.classList.remove('active'));document.getElementById('ep'+idx).classList.add('active');el.classList.add('active');}
+let show=true;setInterval(()=>{show=!show;['c1','c2'].forEach(id=>{const e=document.getElementById(id);if(e)e.style.opacity=show?'1':'0';});},500);
 </script>
 </body>
 </html>
