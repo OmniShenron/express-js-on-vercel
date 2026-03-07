@@ -8,9 +8,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-:root{--g:#00ff41;--g2:#00cc33;--r:#ff4136;--b:#00aaff;--y:#ffe000;--bg:#030603;--s1:#070d07;--s2:#0a110a;--muted:#3a5c3a;--border:rgba(0,255,65,.1);--text:#c8e6c8;--bright:#e8ffe8;--font:'Share Tech Mono',monospace;--head:'Orbitron',monospace;}
+:root{--g:#00ff41;--g2:#00cc33;--r:#ff4136;--b:#00aaff;--y:#ffe000;--bg:#030603;--s1:#070d07;--s2:#0a110a;--muted:#3a5c3a;--border:rgba(0,255,65,.1);--text:#c8e6c8;--bright:#e8ffe8;--font:'Share Tech Mono',monospace;--head:'Orbitron',monospace;--panel:#060d06;--accent2:#84f6ff;}
 html{scroll-behavior:smooth;width:100%;}
-body{background:var(--bg);color:var(--text);font-family:var(--font);overflow-x:hidden;width:100%;cursor:none;}
+body{background:var(--bg);color:var(--text);font-family:var(--font);overflow-x:hidden;width:100%;cursor:none;transition:background .35s,color .35s;}
+[data-theme="cobalt"]{--g:#84f6ff;--g2:#4ecae6;--r:#ff7f7f;--b:#72a9ff;--y:#f7d46b;--bg:#030711;--s1:#050d1a;--s2:#081222;--muted:#4f6985;--border:rgba(132,246,255,.18);--text:#c8e3ff;--bright:#e8f4ff;--panel:#0b1525;--accent2:#8de2ff;}
+[data-theme="violet"]{--g:#cf80ff;--g2:#ae5cff;--r:#ff86b2;--b:#7ec8ff;--y:#ffd36e;--bg:#0a0412;--s1:#12071f;--s2:#190b2a;--muted:#7f5a99;--border:rgba(207,128,255,.2);--text:#ecd7ff;--bright:#f8efff;--panel:#1a0d2b;--accent2:#ffc6ff;}
+#progress{position:fixed;left:0;top:0;height:2px;background:linear-gradient(90deg,var(--g),var(--accent2));width:0;z-index:9500;box-shadow:0 0 12px var(--g);}
 #cur{width:4px;height:18px;background:var(--g);position:fixed;top:0;left:0;pointer-events:none;z-index:9999;mix-blend-mode:screen;box-shadow:0 0 8px var(--g);}
 #curDot{width:20px;height:20px;border:1px solid rgba(0,255,65,.35);position:fixed;top:0;left:0;pointer-events:none;z-index:9998;}
 body::before{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.07) 2px,rgba(0,0,0,.07) 4px);pointer-events:none;z-index:8500;}
@@ -190,6 +193,30 @@ footer{position:relative;z-index:1;padding:1.3rem 4vw;border-top:1px solid var(-
 footer p{font-size:.6rem;color:var(--muted);}
 footer span{color:var(--g);}
 
+.utility-dock{position:fixed;right:18px;bottom:18px;z-index:7000;display:flex;flex-direction:column;gap:.55rem;}
+.dock-btn{border:1px solid var(--border);background:rgba(6,10,6,.9);color:var(--text);width:42px;height:42px;display:grid;place-items:center;font-size:.95rem;cursor:none;transition:all .2s;backdrop-filter:blur(7px);}
+.dock-btn:hover{color:var(--g);border-color:rgba(0,255,65,.35);box-shadow:0 0 18px rgba(0,255,65,.2);}
+
+.overlay{position:fixed;inset:0;background:rgba(3,6,3,.62);z-index:8000;display:none;align-items:flex-start;justify-content:center;padding:12vh 1rem 1rem;backdrop-filter:blur(8px);}
+.overlay.open{display:flex;}
+.cmdk{width:min(680px,100%);background:var(--panel);border:1px solid var(--border);box-shadow:0 0 30px rgba(0,0,0,.4);}
+.cmdk-head{padding:.9rem 1rem;border-bottom:1px solid var(--border);font-size:.65rem;color:var(--muted);display:flex;justify-content:space-between;letter-spacing:.06em;}
+.cmdk input{width:100%;background:transparent;border:none;outline:none;color:var(--bright);font-family:var(--font);font-size:.8rem;padding:.95rem 1rem;border-bottom:1px solid var(--border);}
+.cmdk-list{padding:.6rem;display:grid;gap:.35rem;}
+.cmdk-item{display:flex;justify-content:space-between;align-items:center;padding:.65rem .7rem;text-decoration:none;color:var(--text);border:1px solid transparent;font-size:.72rem;}
+.cmdk-item:hover{border-color:var(--border);background:rgba(0,255,65,.05);color:var(--g);}
+.cmdk-item kbd{font-size:.58rem;color:var(--muted);}
+
+.lab-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1rem;}
+.lab-card{border:1px solid var(--border);padding:1.1rem;background:linear-gradient(145deg,rgba(255,255,255,.02),transparent);position:relative;overflow:hidden;min-height:145px;}
+.lab-card::before{content:'';position:absolute;inset:-35% -20% auto; height:120px;background:radial-gradient(circle,var(--g),transparent 65%);opacity:.08;pointer-events:none;}
+.lab-k{font-size:.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;margin-bottom:.55rem;}
+.lab-h{font-family:var(--head);font-size:1rem;color:var(--bright);margin-bottom:.5rem;}
+.lab-p{font-size:.68rem;line-height:1.7;color:var(--muted);}
+.lab-mini{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem;}
+
+@media(max-width:900px){.lab-grid{grid-template-columns:1fr;}}
+
 /* GLITCH */
 .glitch{position:relative;}
 .glitch::before,.glitch::after{content:attr(data-text);position:absolute;top:0;left:0;}
@@ -278,6 +305,34 @@ footer span{color:var(--g);}
       <div class="av-c ac-tl"></div><div class="av-c ac-tr"></div>
       <div class="av-c ac-bl"></div><div class="av-c ac-br"></div>
       <img class="av-img" src="avatar.png" alt="Shanmukha Sai Praneeth"/>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- INNOVATION LAB -->
+<div id="lab" class="sec-outer">
+<div class="sec-inner">
+  <div class="fi"><div class="sec-pre">00 &mdash; innovation</div><h2 class="sec-h">Creative <span>Interface Lab</span></h2></div>
+  <div class="lab-grid fi">
+    <div class="lab-card">
+      <div class="lab-k">inspired by modern portfolio patterns</div>
+      <div class="lab-h">Mission Control Timeline</div>
+      <p class="lab-p">A cinematic first impression inspired by immersive portfolio experiences: floating ambient layers, kinetic metrics, and command-like navigation to make hiring managers explore, not skim.</p>
+      <div class="h-btns" style="margin:1rem 0 0;">
+        <a href="#projects" class="btn-hack">Explore Projects</a>
+        <button class="btn-hack" onclick="openPalette()">Open Command Palette</button>
+      </div>
+    </div>
+    <div class="lab-card">
+      <div class="lab-k">accessibility + delight</div>
+      <div class="lab-h">Theme Morph</div>
+      <p class="lab-p">Switch between Matrix, Cobalt, and Violet themes in one click. The full UI palette updates while preserving high contrast and the terminal identity.</p>
+      <div class="lab-mini">
+        <button class="btn-hack" onclick="setTheme('matrix')">Matrix</button>
+        <button class="btn-hack" onclick="setTheme('cobalt')">Cobalt</button>
+        <button class="btn-hack" onclick="setTheme('violet')">Violet</button>
+      </div>
     </div>
   </div>
 </div>
@@ -585,6 +640,28 @@ footer span{color:var(--g);}
   <p>DevOps &amp; SRE <span>&#9679;</span> Kensium Solutions</p>
 </footer>
 
+<div id="progress"></div>
+<div class="utility-dock">
+  <button class="dock-btn" title="Theme" onclick="rotateTheme()">◐</button>
+  <button class="dock-btn" title="Command Palette" onclick="openPalette()">⌘</button>
+  <a class="dock-btn" title="Top" href="#hero">↑</a>
+</div>
+
+<div id="palette" class="overlay" onclick="if(event.target.id==='palette')closePalette()">
+  <div class="cmdk">
+    <div class="cmdk-head"><span>COMMAND PALETTE</span><span>ESC to close</span></div>
+    <input id="cmdInput" placeholder="Type to filter sections..." autocomplete="off"/>
+    <div id="cmdList" class="cmdk-list">
+      <a class="cmdk-item" data-label="About" href="#about"><span>Jump to About</span><kbd>A</kbd></a>
+      <a class="cmdk-item" data-label="Experience" href="#experience"><span>Jump to Experience</span><kbd>E</kbd></a>
+      <a class="cmdk-item" data-label="Projects" href="#projects"><span>Jump to Projects</span><kbd>P</kbd></a>
+      <a class="cmdk-item" data-label="Skills" href="#skills"><span>Jump to Skills</span><kbd>S</kbd></a>
+      <a class="cmdk-item" data-label="Contact" href="#contact"><span>Jump to Contact</span><kbd>C</kbd></a>
+      <a class="cmdk-item" data-label="Download Resume" href="mailto:saipraneeth3722@gmail.com"><span>Request Resume</span><kbd>R</kbd></a>
+    </div>
+  </div>
+</div>
+
 <script>
 const canvas=document.getElementById('matrix'),ctx=canvas.getContext('2d');
 function rsz(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}rsz();
@@ -607,6 +684,33 @@ const so=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.targ
 document.querySelectorAll('.sk-blk').forEach(el=>so.observe(el));
 function switchExp(idx,el){document.querySelectorAll('.exp-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.exp-tab').forEach(n=>n.classList.remove('active'));document.getElementById('ep'+idx).classList.add('active');el.classList.add('active');}
 let show=true;setInterval(()=>{show=!show;['c1','c2'].forEach(id=>{const e=document.getElementById(id);if(e)e.style.opacity=show?'1':'0';});},500);
+
+const prog=document.getElementById('progress');
+window.addEventListener('scroll',()=>{const h=document.documentElement;const d=h.scrollHeight-h.clientHeight;const p=d?((h.scrollTop/d)*100):0;prog.style.width=p+'%';});
+
+const themes=['matrix','cobalt','violet'];
+let themeIdx=0;
+function setTheme(theme){document.body.dataset.theme=theme==='matrix'?'':theme;localStorage.setItem('theme',theme);themeIdx=Math.max(0,themes.indexOf(theme));}
+function rotateTheme(){themeIdx=(themeIdx+1)%themes.length;setTheme(themes[themeIdx]);}
+const savedTheme=localStorage.getItem('theme')||'matrix';setTheme(savedTheme);
+
+const palette=document.getElementById('palette');
+const cmdInput=document.getElementById('cmdInput');
+const cmdItems=[...document.querySelectorAll('.cmdk-item')];
+function openPalette(){palette.classList.add('open');cmdInput.value='';filterCmd();setTimeout(()=>cmdInput.focus(),10);}
+function closePalette(){palette.classList.remove('open');}
+function filterCmd(){const q=cmdInput.value.toLowerCase().trim();cmdItems.forEach(i=>{i.style.display=i.dataset.label.toLowerCase().includes(q)?'flex':'none';});}
+cmdInput?.addEventListener('input',filterCmd);
+cmdItems.forEach(i=>i.addEventListener('click',()=>closePalette()));
+document.addEventListener('keydown',e=>{
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openPalette();}
+  if(e.key==='Escape')closePalette();
+  const key=e.key.toLowerCase();
+  if(['a','e','p','s','c'].includes(key)&&!palette.classList.contains('open')){
+    const map={a:'#about',e:'#experience',p:'#projects',s:'#skills',c:'#contact'};
+    const target=document.querySelector(map[key]);if(target)target.scrollIntoView({behavior:'smooth'});
+  }
+});
 </script>
 </body>
 </html>
